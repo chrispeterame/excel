@@ -49,18 +49,12 @@ if "%SOURCE_DIR%"=="" (
     )
 )
 
-set "PS_SCRIPT=%SCRIPT_DIR%VideoClassifier-English.ps1"
-
-if not exist "%PS_SCRIPT%" (
-    set "PS_SCRIPT=%SCRIPT_DIR%VideoClassifier-PowerShell.ps1"
-)
+set "PS_SCRIPT=%SCRIPT_DIR%视频分类工具_最终版.ps1"
 
 if not exist "%PS_SCRIPT%" (
     echo [ERROR] PowerShell script not found!
-    echo Please ensure one of these files exists in:
-    echo        !SCRIPT_DIR!
-    echo   - VideoClassifier-English.ps1
-    echo   - VideoClassifier-PowerShell.ps1
+    echo Please ensure this file exists:
+    echo        视频分类工具_最终版.ps1
     pause
     exit /b 1
 )
