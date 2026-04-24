@@ -1,8 +1,8 @@
 # 视频分类工具依赖
 # 安装方式: pip install -r requirements.txt
 
-# 推荐使用 moviepy（功能更强大）
+# 基础依赖
 moviepy>=1.0.0
 
-# 或者使用 opencv-python（更轻量）
-# opencv-python>=4.0.0
+# 打包EXE需要的依赖
+# pyinstaller>=5.0.0
